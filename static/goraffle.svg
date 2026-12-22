@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64">
-  <!-- goraffle ticket: oxblood #8e1b2b, corner bites + side notches, white star, tilted 10° -->
+  <!-- goraffle ticket: corner bites + side notches, star cut out, tilted 10°; near-black, near-white in dark mode -->
+  <style>
+    .ticket { fill: #1c1917; }
+    @media (prefers-color-scheme: dark) {
+      .ticket { fill: #fafaf9; }
+    }
+  </style>
   <g transform="rotate(-10 32 32)">
-    <path fill="#8e1b2b" d="M9.4 16 H54.6 A4.4 4.4 0 0 0 59 20.4 V28.0 A4 4 0 0 0 59 36.0 V43.6 A4.4 4.4 0 0 0 54.6 48 H9.4 A4.4 4.4 0 0 0 5 43.6 V36.0 A4 4 0 0 0 5 28.0 V20.4 A4.4 4.4 0 0 0 9.4 16 Z"/>
-    <polygon fill="#ffffff" points="32.00,23.60 34.38,29.32 40.56,29.82 35.85,33.85 37.29,39.88 32.00,36.65 26.71,39.88 28.15,33.85 23.44,29.82 29.62,29.32"/>
+    <path class="ticket" fill-rule="evenodd" d="M9.4 16 H54.6 A4.4 4.4 0 0 0 59 20.4 V28.0 A4 4 0 0 0 59 36.0 V43.6 A4.4 4.4 0 0 0 54.6 48 H9.4 A4.4 4.4 0 0 0 5 43.6 V36.0 A4 4 0 0 0 5 28.0 V20.4 A4.4 4.4 0 0 0 9.4 16 Z M32.00 23.60 L34.38 29.32 L40.56 29.82 L35.85 33.85 L37.29 39.88 L32.00 36.65 L26.71 39.88 L28.15 33.85 L23.44 29.82 L29.62 29.32 Z"/>
   </g>
 </svg>
